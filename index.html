@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial=1.0">
+    <title>AI 示范官网</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:"Microsoft Yahei",sans-serif;color:#333;background:#f8f9fa;}
+        /* 导航栏 */
+        header{background:#2563eb;padding:0 2rem;box-shadow:0 2px 10px #0002;}
+        .nav{max-width:1200px;margin:0 auto;height:60px;display:flex;align-items:center;justify-content:space-between;}
+        .logo{color:#fff;font-size:22px;font-weight:bold;}
+        .nav-list{display:flex;gap:2rem;}
+        .nav-list a{color:#fff;text-decoration:none;transition:0.3s;}
+        .nav-list a:hover{color:#bfdbfe;}
+        /* 轮播banner */
+        .banner{height:450px;background:linear-gradient(135deg,#2563eb,#60a5fa);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:2rem;}
+        .banner h1{font-size:48px;margin-bottom:1rem;}
+        .banner p{font-size:18px;opacity:0.9;max-width:600px;}
+        .btn{margin-top:2rem;padding:12px 30px;background:#fff;color:#2563eb;border-radius:30px;text-decoration:none;font-weight:bold;transition:0.3s;}
+        .btn:hover{background:#eef6ff;}
+        /* 内容板块 */
+        .container{max-width:1200px;margin:6rem auto;padding:0 2rem;}
+        .title{text-align:center;font-size:32px;margin-bottom:4rem;color:#2563eb;}
+        .card-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;}
+        .card{background:#fff;padding:2rem;border-radius:12px;box-shadow:0 2px 15px #0001;transition:0.3s;}
+        .card:hover{transform:translateY(-5px);}
+        .card h3{margin:1rem 0;color:#2563eb;}
+        /* 联系区 */
+        .contact{background:#eef6ff;padding:4rem 2rem;text-align:center;}
+        /* 底部 */
+        footer{background:#1e40af;color:#fff;text-align:center;padding:2rem;}
+        /* 移动端适配 */
+        @media(max-width:768px){
+            .banner h1{font-size:32px;}
+            .nav-list{display:none;}
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航 -->
+    <header>
+        <div class="nav">
+            <div class="logo">AI 网页</div>
+            <div class="nav-list">
+                <a href="#home">首页</a>
+                <a href="#about">关于</a>
+                <a href="#service">服务</a>
+                <a href="#contact">联系</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 首页banner -->
+    <section class="banner" id="home">
+        <div>
+            <h1>AI 一键打造网页</h1>
+            <p>极简设计、响应式布局、全功能页面，一键打开直接使用，快速搭建专属网站</p>
+            <a href="#service" class="btn">了解更多</a>
+        </div>
+    </section>
+
+    <!-- 服务板块 -->
+    <div class="container" id="service">
+        <h2 class="title">核心功能</h2>
+        <div class="card-wrap">
+            <div class="card">
+                <h3>AI 极速搭建</h3>
+                <p>全程AI辅助，零基础快速制作网页，无需复杂代码。</p>
+            </div>
+            <div class="card">
+                <h3>全响应式</h3>
+                <p>电脑、手机、平板自动适配，多设备完美展示。</p>
+            </div>
+            <div class="card">
+                <h3>简约美观</h3>
+                <p>高端简约UI设计，干净清爽，视觉体验极佳。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 关于 -->
+    <div class="container" id="about">
+        <h2 class="title">关于我们</h2>
+        <div style="background:#fff;padding:2rem;border-radius:12px;line-height:1.8;">
+            <p>专注AI网页定制、网站制作、页面优化，提供一站式网页解决方案。<br>
+            简约风格、企业官网、个人主页、作品展示页均可快速定制。</p>
+        </div>
+    </div>
+
+    <!-- 联系 -->
+    <section class="contact" id="contact">
+        <h2 class="title">联系我们</h2>
+        <p>邮箱：demo@aiweb.com</p>
+        <p>电话：123-4567-8900</p>
+    </section>
+
+    <!-- 底部 -->
+    <footer>
+        <p>© 2026 AI 网页制作 版权所有</p>
+    </footer>
+</body>
+</html>
